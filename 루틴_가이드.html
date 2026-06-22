@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>건강 루틴 가이드</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      background: #f5f5f5;
+      padding: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.5rem; margin-bottom: 4px; }
+    .subtitle { color: #666; font-size: 0.9rem; margin-bottom: 20px; }
+    section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+    h2 {
+      font-size: 1.1rem;
+      color: #2563eb;
+      border-bottom: 2px solid #dbeafe;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+    h3 { font-size: 0.95rem; margin: 12px 0 6px; color: #374151; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 8px 0; }
+    th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; }
+    th { background: #eff6ff; font-weight: 600; }
+    tr:nth-child(even) { background: #f9fafb; }
+    .tag {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-right: 4px;
+    }
+    .daily-box {
+      background: #fef3c7;
+      border-left: 4px solid #f59e0b;
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.88rem;
+      margin: 10px 0;
+    }
+    .checklist { list-style: none; }
+    .checklist li {
+      padding: 6px 0;
+      border-bottom: 1px solid #f3f4f6;
+      font-size: 0.88rem;
+    }
+    .checklist li::before { content: "☐ "; color: #9ca3af; }
+    .print-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      box-shadow: 0 2px 8px rgba(37,99,235,.4);
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      section { box-shadow: none; border: 1px solid #ddd; page-break-inside: avoid; }
+      .print-btn { display: none; }
+    }
+    @media (max-width: 600px) {
+      table { font-size: 0.78rem; }
+      th, td { padding: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>🏋️ 건강 루틴 가이드</h1>
+<p class="subtitle">170cm · 70kg · 26세 · 목표: 체조/철봉 기초 → 선수급</p>
+
+<section>
+  <h2>📅 주간 운동 스케줄</h2>
+  <table>
+    <tr><th>요일</th><th>내용</th><th>시간</th></tr>
+    <tr><td><strong>매일</strong></td><td>자세·유연성 (거북목/라운드숄더)</td><td>10~15분</td></tr>
+    <tr><td>월</td><td>상체 푸시 + 코어</td><td>40분</td></tr>
+    <tr><td>화</td><td>하체 + 유연성</td><td>40분</td></tr>
+    <tr><td>수</td><td>상체 풀 + 자세</td><td>40분</td></tr>
+    <tr><td>목</td><td>하체 + 코어</td><td>40분</td></tr>
+    <tr><td>금</td><td>전신 서킷 (가볍게)</td><td>30분</td></tr>
+    <tr><td>토</td><td>유연성 집중</td><td>45~60분</td></tr>
+    <tr><td>일</td><td>휴식 / 가벼운 산책</td><td>-</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>🧘 매일 자세 루틴 (필수)</h2>
+  <ul class="checklist">
+    <li>벽에 등·엉덩이·뒤통수 붙고 서기 — 1분</li>
+    <li>턱 당기기 (chin tuck) — 2세트 × 10회</li>
+    <li>Y-T-W (엎드려 팔 들기) — 각 10회 × 2세트</li>
+    <li>가슴·어깨 스트레치 (문틀) — 각 30초</li>
+    <li>고양이-소 — 10회</li>
+    <li>흉추 롤링 (폼롤러/수건) — 2분</li>
+    <li>손목·어깨 순환 — 각 10회</li>
+  </ul>
+</section>
+
+<section>
+  <h2>💪 요일별 운동 상세</h2>
+
+  <h3>월 · 상체 푸시 + 코어</h3>
+  <table>
+    <tr><th>운동</th><th>세트×횟수</th><th>메모</th></tr>
+    <tr><td>푸시업 (벽→무릎→본)</td><td>3×8~12</td><td>못하면 쉬운 버전</td></tr>
+    <tr><td>딥스</td><td>3×5~8</td><td>어깨 아프면 중단</td></tr>
+    <tr><td>플랭크</td><td>3×30~45초</td></tr>
+    <tr><td>데드버그</td><td>3×10</td></tr>
+    <tr><td>Hollow body hold</td><td>3×15~20초</td><td>체조 기초</td></tr>
+  </table>
+
+  <h3>화·목 · 하체 + 유연성</h3>
+  <table>
+    <tr><th>운동</th><th>세트×횟수</th></tr>
+    <tr><td>스쿼트</td><td>4×12~15</td></tr>
+    <tr><td>런지</td><td>3×10 (각 다리)</td></tr>
+    <tr><td>글루트 브릿지</td><td>3×15</td></tr>
+    <tr><td>카프 레이즈</td><td>3×15</td></tr>
+    <tr><td>햄스트링 스트레치</td><td>2×30초</td></tr>
+    <tr><td>고관절 플렉서 스트레치</td><td>2×30초</td></tr>
+  </table>
+
+  <h3>수 · 상체 풀 + 자세</h3>
+  <table>
+    <tr><th>운동</th><th>세트×횟수</th></tr>
+    <tr><td>데드행 (철봉/문틀)</td><td>4×5~8</td></tr>
+    <tr><td>역행 푸시업</td><td>3×8</td></tr>
+    <tr><td>밴드 풀어파트</td><td>3×15</td></tr>
+    <tr><td>Face pull</td><td>3×15</td></tr>
+    <tr><td>스capular pull-up (매달리기)</td><td>3×5</td></tr>
+    <tr><td>데드행 (매달리기)</td><td>30초~1분</td></tr>
+  </table>
+
+  <h3>금 · 전신 서킷 (4~5라운드)</h3>
+  <p style="font-size:0.88rem;">푸시업 10 → 스쿼트 15 → 데드행 5 → 플랭크 30초 (라운드 사이 1분 휴식)</p>
+
+  <h3>토 · 유연성 집중</h3>
+  <p style="font-size:0.88rem;">어깨(문틀, 크로스, 오버헤드) · 햄스트링·고관절(좌전굴, 개구리, 비둘기) · 척추(고양이-소, 비틀기) · 손목</p>
+</section>
+
+<section>
+  <h2>🍽️ 식단 가이드</h2>
+  <p style="margin-bottom:10px;">
+    <span class="tag">단백질 130~150g</span>
+    <span class="tag">칼로리 2000~2200</span>
+    <span class="tag">물 2~2.5L</span>
+  </p>
+
+  <h3>아침 (30~40g 단백질)</h3>
+  <table>
+    <tr><th>옵션</th><th>메뉴</th></tr>
+    <tr><td>A</td><td>계란 3개 + 현미밥 반공기 + 나물</td></tr>
+    <tr><td>B</td><td>그릭요거트 200g + 바나나 + 견과류</td></tr>
+    <tr><td>C</td><td>프로틴 1스coop + 오트밀 + 땅콩버터</td></tr>
+  </table>
+
+  <h3>점심 — 회사밥 선택법</h3>
+  <div class="daily-box">
+    ✅ 밥 1/2~2/3 · 맑은 국 · 고기/생선/두부/계란 2가지+ · 나물 적극<br>
+    ❌ 튀김, 제육/돈까스, 치킨, 라면, 디저트
+  </div>
+
+  <h3>저녁 (40~50g 단백질)</h3>
+  <p style="font-size:0.88rem;">운동일: 닭/소/연어 150~200g + 현미/고구마 + 채소 · 휴일: 기름·탄수 줄이기</p>
+
+  <h3>간식</h3>
+  <p style="font-size:0.88rem;">프로틴, 삶은 계란, 그릭요거트, 두유 (단백질 부족할 때만)</p>
+</section>
+
+<section>
+  <h2>🎯 단계별 목표</h2>
+  <table>
+    <tr><th>기간</th><th>목표</th></tr>
+    <tr><td>0~3개월</td><td>자세 교정, 관절 가동성, 기본 근지구력</td></tr>
+    <tr><td>3개월</td><td>푸시업 15×3, 데드행 5×3, 플랭크 60초</td></tr>
+    <tr><td>6개월</td><td>턱걸이 5~8회, 딥스 10회, L-시트 20초</td></tr>
+    <tr><td>1년</td><td>턱걸이 10+, 머슬업 준비, 핸드스탠드</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>📝 오늘 체크리스트</h2>
+  <ul class="checklist">
+    <li>자세 루틴 10분 완료</li>
+    <li>오늘 운동 완료</li>
+    <li>단백질 130g+ 섭취</li>
+    <li>물 2L+</li>
+    <li>거북목 의식 (폰·모니터 높이)</li>
+  </ul>
+</section>
+
+<button class="print-btn" onclick="window.print()">🖨️ 인쇄 / PDF 저장</button>
+
+</body>
+</html>

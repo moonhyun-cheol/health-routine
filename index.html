@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="오늘의 식단·맨몸 운동·레벨 목표를 한눈에">
+  <title>오늘의 건강 루틴</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <div>
+      <h1>오늘의 건강 루틴</h1>
+      <p id="app-date"></p>
+      <div id="summary-bar"></div>
+    </div>
+    <span id="level-badge"></span>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>🍽 오늘의 식단</h2>
+    <div id="meals-section"></div>
+  </section>
+
+  <section>
+    <h2>🛒 이번 주 장보기</h2>
+    <div id="grocery-section"></div>
+  </section>
+
+  <section>
+    <h2>🧘 자세 · 스트레칭 (매일)</h2>
+    <div id="posture-section"></div>
+  </section>
+
+  <section>
+    <h2>💪 오늘의 운동</h2>
+    <div id="workout-section"></div>
+  </section>
+
+  <section>
+    <h2>🎯 레벨 &amp; 다음 목표</h2>
+    <div id="level-section"></div>
+    <button type="button" class="btn btn-ghost" id="toggle-stats">📊 내 기록 입력하기</button>
+    <div id="stats-panel">
+      <p class="hint" style="margin-bottom:10px">최근 최고 기록을 입력하면 레벨과 목표가 자동 계산됩니다.</p>
+      <div class="stats-grid" id="stats-form"></div>
+      <button type="button" class="btn btn-primary" id="save-stats">저장</button>
+    </div>
+  </section>
+</main>
+
+<div id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
